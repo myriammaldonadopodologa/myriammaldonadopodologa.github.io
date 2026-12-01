@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Podóloga en Tomé · Myriam Maldonado H. · Podología clínica y a domicilio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%231D5C62%27/%3E%3Cpath d=%27M32 12s14 14.5 14 24.5a14 14 0 0 1-28 0C18 26.5 32 12 32 12z%27 fill=%27%23fff%27/%3E%3Cpath d=%27M32 30v13M25.5 36.5h13%27 stroke=%27%231D5C62%27 stroke-width=%274%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:url" content="https://myriammaldonadopodologa.cl/">
+<meta property="og:title" content="Myriam Maldonado H. · Podóloga clínica en Tomé">
+<meta property="og:description" content="Especializada en pie diabético. Consulta en Tomé y atención a domicilio en Tomé y Talcahuano. Pide hora por WhatsApp.">
+<meta property="og:image" content="https://myriammaldonadopodologa.cl/myriam-maldonado.jpg">
+<meta name="theme-color" content="#1D5C62">
 <link rel="canonical" href="https://myriammaldonadopodologa.cl/">
 <meta name="description" content="Podóloga clínica en Tomé especializada en pie diabético. También uñas encarnadas, hongos, callos, durezas y reconstrucción de uñas. Atención en consulta (Sotomayor 1235) y a domicilio. Pide hora por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,20 +21,43 @@
 {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
-  "name": "Podología Clínica Myriam Maldonado H.",
+  "name": "Myriam Maldonado H. - Podóloga clínica",
+  "alternateName": "Podología Clínica Myriam Maldonado H.",
   "url": "https://myriammaldonadopodologa.cl/",
+  "image": "https://myriammaldonadopodologa.cl/myriam-maldonado.jpg",
   "description": "Podóloga clínica en Tomé especializada en el cuidado y tratamiento del pie diabético, con atención en consulta y a domicilio.",
+  "medicalSpecialty": "Podiatric",
+  "knowsAbout": [
+    "Pie diabético",
+    "Uña encarnada",
+    "Onicomicosis",
+    "Hiperqueratosis",
+    "Reconstrucción ungueal",
+    "Ortonixia"
+  ],
   "telephone": "+56 9 5618 1870",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Sotomayor 1235, Oficina 6, segundo piso",
     "addressLocality": "Tomé",
     "addressRegion": "Biobío",
-    "addressCountry": "CL"
+    "addressCountry": "CL",
+    "postalCode": "4161063"
   },
-  "areaServed": ["Tomé", "Talcahuano"],
-  "openingHours": ["Mo-Th 10:30-19:00", "Sa 10:30-19:00"],
-  "sameAs": ["https://www.instagram.com/myriammaldonado.podologa/"]
+  "areaServed": [
+    "Tomé",
+    "Talcahuano"
+  ],
+  "openingHours": [
+    "Mo-Th 10:30-19:00",
+    "Sa 10:30-19:00"
+  ],
+  "priceRange": "$10.000 - $30.000",
+  "paymentAccepted": "Efectivo, tarjeta, transferencia",
+  "currenciesAccepted": "CLP",
+  "sameAs": [
+    "https://www.instagram.com/myriammaldonado.podologa/"
+  ]
 }
 </script>
 <style>
@@ -75,7 +106,7 @@ nav a:hover{color:var(--mar)}
 
 /* portada */
 .hero{background:var(--espuma);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:2.5rem;align-items:center;padding-top:4rem;padding-bottom:6.5rem}
+.hero .wrap{display:grid;grid-template-columns:1.75fr 1fr;gap:2.5rem;align-items:center;padding-top:4rem;padding-bottom:6.5rem}
 .hero p.intro{font-size:1.25rem}
 .acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
 .retrato{position:relative;justify-self:center}
@@ -181,10 +212,40 @@ footer .ico{width:1.3rem;height:1.3rem}
 .precio small{display:block;font-weight:400;font-size:.8rem;color:var(--mar)}
 @media (max-width:520px){.precio{font-size:1.15rem;min-width:6rem}}
 @media print{.tarifas li{break-inside:avoid}}
+.confianza{padding:1.2rem 0 0}
+.confianza ul{list-style:none;margin:0;padding:1.4rem 1.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;border:1px solid #D5E3E1;border-radius:16px}
+.confianza li{display:flex;gap:.8rem;align-items:flex-start;font-size:1rem;line-height:1.4}
+.confianza strong{display:block;font-weight:500}
+.confianza span:not(.disco){color:#45606A;font-size:.92rem}
+@media (max-width:860px){.confianza ul{grid-template-columns:1fr}}
+.forma .reservar{margin-top:.8rem}
+.forma .reservar.rosa{background:var(--rosa)}
+.forma .reservar.rosa:hover{background:#962E5C}
+.mapa{width:100%;height:240px;border:0;border-radius:12px;margin:0 0 1rem;display:block}
+.opiniones .acciones{margin-top:1rem}
+@media (max-width:520px){.redes a[aria-label="WhatsApp"],.redes a[aria-label="Ver en Google Maps"]{display:none}}
+.nota-google{font-weight:500;display:flex;align-items:center;gap:.6rem;margin-bottom:1.2rem}
+.estrellas{color:#E3A008;letter-spacing:.1em;font-size:1.15rem}
+.carrusel{position:relative}
+.pista{list-style:none;margin:0;padding:.2rem .2rem 1rem;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 1.2rem)/2);gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.pista::-webkit-scrollbar{display:none}
+.resena{scroll-snap-align:start;background:var(--espuma);border-radius:16px;padding:1.6rem 1.6rem 1.3rem;display:flex;flex-direction:column;gap:.7rem}
+.resena blockquote{margin:0;font-size:1.1rem;line-height:1.6;flex:1}
+.resena .autor{margin:0;font-weight:500;font-size:1rem}
+.resena .autor span{font-weight:300;color:#45606A;font-size:.9rem}
+.flecha{position:absolute;top:42%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:none;background:#fff;color:var(--mar);font-size:1.8rem;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(18,62,67,.2);z-index:2;display:none}
+.flecha.prev{left:-14px}.flecha.next{right:-14px}
+.carrusel.desborda .flecha{display:block}
+@media (max-width:760px){.pista{grid-auto-columns:88%}.carrusel.desborda .flecha{display:none}}
+@media (prefers-reduced-motion:reduce){.pista{scroll-behavior:auto}}
+@media print{.flecha{display:none!important}.pista{grid-auto-flow:row;grid-auto-columns:auto;overflow:visible}}
 /* botón flotante en móvil */
 .flotante{display:none}
 @media (max-width:760px){
-  .flotante{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:6;justify-content:center;box-shadow:0 6px 20px rgba(18,62,67,.35)}
+  .flotante{display:grid;grid-template-columns:1fr 1.4fr;gap:.6rem;position:fixed;left:.8rem;right:.8rem;bottom:.8rem;z-index:6}
+  .flotante .btn{justify-content:center;box-shadow:0 6px 20px rgba(18,62,67,.3)}
+  .flotante .llamar{background:#fff}
+  footer{padding-bottom:7rem}
 }
 
 @media print{
@@ -192,7 +253,7 @@ footer .ico{width:1.3rem;height:1.3rem}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body{font-size:11pt}
   header{position:static;backdrop-filter:none}
-  nav,.flotante,.redes{display:none!important}
+  nav,.flotante,.redes,.mapa,.opiniones .acciones,.forma .reservar{display:none!important}
   .hero .wrap{grid-template-columns:1.5fr 1fr;padding-top:2rem;padding-bottom:4rem}
   .retrato{order:0}
   .formas,.diabetico .wrap,.lugar .wrap{grid-template-columns:1fr 1fr}
@@ -227,6 +288,10 @@ footer .ico{width:1.3rem;height:1.3rem}
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.2-3.8 4.2-5.5 7.5-5.5s6.3 1.7 7.5 5.5"/></symbol>
   <symbol id="i-nail" viewBox="0 0 24 24"><path d="M7.5 21V10a4.5 4.5 0 0 1 9 0v11"/><path d="M9.5 10.5a2.5 2.5 0 0 1 5 0V13h-5z"/><path d="M19 3v4M17 5h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
   <symbol id="i-euro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.2c-.6-.9-1.7-1.4-3-1.4-1.7 0-2.9.9-2.9 2.1 0 2.8 6 1.6 6 4.3 0 1.3-1.3 2.1-3.1 2.1-1.4 0-2.6-.6-3.1-1.5M12 6v1.8M12 16.3V18"/></symbol>
  </defs>
 </svg>
@@ -241,6 +306,7 @@ footer .ico{width:1.3rem;height:1.3rem}
       <a href="#preguntas">Preguntas</a>
     </nav>
     <div class="redes">
+      <a href="tel:+56956181870" aria-label="Llamar" title="Llamar"><svg class="ico"><use href="#i-phone"/></svg></a>
       <a href="https://wa.me/56956181870?text=Hola%20Myriam%2C%20quiero%20pedir%20hora" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
       <a href="https://www.instagram.com/myriammaldonado.podologa/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-ig"/></svg></a>
       <a href="https://www.google.com/maps/search/?api=1&query=Sotomayor+1235,+Tom%C3%A9,+Chile" target="_blank" rel="noopener" aria-label="Ver en Google Maps" title="Google Maps"><svg class="ico"><use href="#i-pin"/></svg></a>
@@ -273,6 +339,16 @@ footer .ico{width:1.3rem;height:1.3rem}
   <svg class="ola" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0 480 70 720 38 S 1200 10 1440 42 V70 H0 Z" fill="#fff"/></svg>
 </div>
 
+<section class="confianza" aria-label="Datos de la profesional">
+  <div class="wrap">
+    <ul>
+      <li><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-badge"/></svg></span><div><strong>Podóloga clínica registrada</strong><span>Registro MINSAL n.º 260849211 · <a href="https://www.superdesalud.gob.cl/tramites/registro-nacional-de-prestadores-individuales-de-salud/" target="_blank" rel="noopener">Comprobar en la Superintendencia de Salud</a></span></div></li>
+      <li><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong>Sesiones de 60 minutos</strong><span>Con calma, explicando cada paso</span></div></li>
+      <li><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><strong>Boleta en consulta</strong><span>Efectivo, tarjeta o transferencia</span></div></li>
+    </ul>
+  </div>
+</section>
+
 <section id="domicilio">
   <div class="wrap">
     <h2>Dos formas de atenderte</h2>
@@ -282,6 +358,7 @@ footer .ico{width:1.3rem;height:1.3rem}
         <h3 class="titulo-ico"><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-clinic"/></svg></span>En la consulta</h3>
         <p>Sotomayor 1235, oficina 6, segundo piso, Tomé.</p>
         <p>Lunes a jueves y sábado, de 10:30 a 19:00.</p>
+        <a class="btn reservar" href="https://wa.me/56956181870?text=Hola%20Myriam%2C%20quiero%20reservar%20una%20hora%20en%20la%20consulta%20de%20Tom%C3%A9." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Reservar en la consulta</a>
       </div>
       <div class="forma casa">
         <h3 class="titulo-ico"><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-house"/></svg></span>En tu casa</h3>
@@ -289,6 +366,7 @@ footer .ico{width:1.3rem;height:1.3rem}
         <p><strong>Zonas:</strong> comuna de Tomé y comuna de Talcahuano.</p>
         <p>Valor: desde $20.000.</p>
         <p>Días: miércoles y viernes, con hora agendada previamente.</p>
+        <a class="btn reservar rosa" href="https://wa.me/56956181870?text=Hola%20Myriam%2C%20quiero%20reservar%20una%20atenci%C3%B3n%20a%20domicilio.%20Mi%20comuna%20es%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Reservar a domicilio</a>
       </div>
     </div>
   </div>
@@ -378,7 +456,35 @@ footer .ico{width:1.3rem;height:1.3rem}
     <div>
       <h2 class="titulo-ico"><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>Dirección</h2>
       <address>Sotomayor 1235, oficina 6, segundo piso<br>Tomé, Región del Biobío</address>
+      <iframe class="mapa" title="Mapa de la consulta en Sotomayor 1235, Tomé" src="https://www.google.com/maps?q=Sotomayor%201235%2C%20Tom%C3%A9%2C%20Chile&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Sotomayor+1235,+Tom%C3%A9,+Chile" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar en Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section class="opiniones" id="opiniones">
+  <div class="wrap">
+    <h2 class="titulo-ico"><span class="disco"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span>Opiniones de pacientes</h2>
+    <p class="nota-google"><span class="estrellas" aria-label="5 de 5 estrellas">★★★★★</span> Valoración 5 de 5 en Google</p>
+    <div class="carrusel" aria-roledescription="carrusel" aria-label="Opiniones de pacientes en Google">
+      <button class="flecha prev" type="button" aria-label="Opinión anterior">‹</button>
+      <ul class="pista">
+        <li class="resena">
+          <span class="estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+          <blockquote>«Excelente profesional, muy dedicada, amable y cuidadosa en su trabajo. Se nota su vocación y el cariño con que atiende a sus pacientes. Entrega mucha confianza…»</blockquote>
+          <p class="autor">María Elisa P. <span>· Opinión de Google · noviembre 2026</span></p>
+        </li>
+        <li class="resena">
+          <span class="estrellas" aria-label="5 de 5 estrellas">★★★★★</span>
+          <blockquote>«La recomiendo, es súper preocupada por uno y se nota que le gusta lo que hace.»</blockquote>
+          <p class="autor">Manuel V. <span>· Opinión de Google · noviembre 2026</span></p>
+        </li>
+      </ul>
+      <button class="flecha next" type="button" aria-label="Opinión siguiente">›</button>
+    </div>
+    <div class="acciones">
+      <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Myriam%20Maldonado-Pod%C3%B3loga%20Tom%C3%A9" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>Ver todas en Google</a>
+      <a class="btn" href="https://g.page/r/CS2qCEBSM3p7EBM/review" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>Dejar mi opinión</a>
     </div>
   </div>
 </section>
@@ -448,6 +554,18 @@ footer .ico{width:1.3rem;height:1.3rem}
   </div>
 </footer>
 
-<a class="btn flotante" href="https://wa.me/56956181870?text=Hola%20Myriam%2C%20quiero%20pedir%20hora" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir hora por WhatsApp</a>
+<div class="flotante">
+  <a class="btn sec llamar" href="tel:+56956181870"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Llamar</a>
+  <a class="btn" href="https://wa.me/56956181870?text=Hola%20Myriam%2C%20quiero%20pedir%20hora" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+<script>
+document.querySelectorAll('.carrusel').forEach(function(c){
+  var p=c.querySelector('.pista');
+  function check(){c.classList.toggle('desborda',p.scrollWidth>p.clientWidth+4)}
+  c.querySelector('.prev').addEventListener('click',function(){p.scrollBy({left:-p.clientWidth*0.9})});
+  c.querySelector('.next').addEventListener('click',function(){p.scrollBy({left:p.clientWidth*0.9})});
+  window.addEventListener('resize',check);check();
+});
+</script>
 </body>
 </html>
